@@ -1,0 +1,6 @@
+{
+  "name": "AI Personal Finance Advisor",
+  "description": "Intelligent personal finance tracking and forecasting assistant with MongoDB Atlas, offline fallback, and full English, Hindi, and Marathi multilingual support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
